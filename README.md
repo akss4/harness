@@ -21,7 +21,8 @@ harness/
 │       └── __main__.py
 ├── tests/
 ├── pyproject.toml
-└── uv.lock
+├── uv.lock
+└── README.md
 
 Setup
 
@@ -44,8 +45,8 @@ Stage 1 — Core Coding Agent
 Future Extensions
 
 - Multi-agent orchestration
-- Persistent memory and context management
-- Sandboxed execution and permissions
+- Persistent memory
+- Sandboxed execution
 - MCP integration
 - RAG and knowledge retrieval
 - Web interface and API
