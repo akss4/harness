@@ -1,6 +1,8 @@
 import os
 from dataclasses import dataclass, field
 
+from dotenv import load_dotenv
+
 
 @dataclass
 class Settings:
@@ -11,7 +13,7 @@ class Settings:
 
 
     def validate(self) -> None:#vaidates the settings to ensure that all required environment variables are provided. If any required variable is missing, it raises a ValueError with a message indicating which variables are missing.
-        missing=[]
+        missing = []
 
         if not self.provider.strip():
             missing.append("LLM_PROVIDER")
@@ -26,6 +28,8 @@ class Settings:
 
 
 def load_settings() -> Settings:
+    load_dotenv() #loads environment variables from a .env file into the environment, allowing you to access them using os.getenv() or similar methods.
+
     return Settings(
         provider=os.getenv("LLM_PROVIDER","openai"),
         model=os.getenv("LLM_MODEL",""),
