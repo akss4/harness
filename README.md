@@ -1,39 +1,53 @@
-Harness
+# **Harness**
 
-An AI Coding Agent Built from Scratch in Python.
+### An AI Coding Agent Built from Scratch in Python.
 
 Harness is an exploration of AI agent engineering, focused on building a coding agent from the ground up while understanding the systems behind it.
 
-Tech Stack
+## Tech Stack
 
 - Python 3.14+
 - uv
 - Hatchling
 
-Project Structure
+## Project Structure
 
-harness/
-├── src/
-│   └── harness/
-│       ├── config/
-│       ├── entities/
-│       ├── __init__.py
-│       └── __main__.py
-├── tests/
-├── pyproject.toml
-├── uv.lock
-└── README.md
+    harness/
+    ├── src/
+    │   └── harness/
+    │       ├── config/
+    │       │   ├── __init__.py
+    │       │   └── settings.py
+    │       ├── entities/
+    │       │   └── __init__.py
+    │       ├── __init__.py
+    │       └── __main__.py
+    ├── tests/
+    ├── pyproject.toml
+    ├── uv.lock
+    ├── .gitignore
+    └── README.md
 
-Setup
+## Setup
 
-git clone https://github.com/akss4/harness.git
-cd harness
-uv sync
-uv run python -m harness
+### Prerequisites
 
-Development Roadmap
+- Python 3.14+
+- [uv](https://docs.astral.sh/uv/)
 
-Stage 1 — Core Coding Agent
+### Installation
+
+    git clone https://github.com/akss4/harness.git
+    cd harness
+    uv sync
+
+### Run
+
+    uv run python -m harness
+
+## Development Roadmap
+
+### Stage 1 — Core Coding Agent
 
 - Project structure and configuration
 - LLM integration
@@ -42,11 +56,11 @@ Stage 1 — Core Coding Agent
 - Tool calling and execution
 - File and shell interaction
 
-Future Extensions
+### Future Extensions
 
 - Multi-agent orchestration
-- Persistent memory
-- Sandboxed execution
+- Persistent memory and context management
+- Sandboxed execution and permissions
 - MCP integration
 - RAG and knowledge retrieval
 - Web interface and API
@@ -55,4 +69,4 @@ Future Extensions
 
 ---
 
-Built incrementally, from first principles.
+*Built incrementally, from first principles.*
