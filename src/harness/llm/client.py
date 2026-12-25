@@ -11,3 +11,13 @@ class LLMClient:
         )
 
         self.model = settings.model
+
+    def generate(self , prompt:str) -> str :
+        responce = self.client.chat.completions.create(
+            model=self.model,
+            messages=[
+                {"role": "user", "content": prompt}
+            ],
+        )
+
+        return responce.choices[0].message.content or ""
